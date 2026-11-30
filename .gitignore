@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release/
+build/
+test-results/
+test-artifacts/
+playwright-report/
+debug.log
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+{
+  "name": "bilivedio",
+  "version": "0.1.1",
+  "private": false,
+  "type": "module",
+  "main": "electron/main.js",
+  "description": "本地 MP4 播放器，使用 JASSUB 实时渲染 ASS 弹幕；视频与弹幕相互独立，可开关、可调帧率。",
+  "author": "wuxshi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wuxshi/Bilivedio.git"
+  },
+  "homepage": "https://github.com/wuxshi/Bilivedio#readme",
+  "bugs": {
+    "url": "https://github.com/wuxshi/Bilivedio/issues"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "electron": "electron .",
+    "test": "playwright test",
+    "icon": "node scripts/make-icon.mjs",
+    "dist:win": "node scripts/make-icon.mjs && vite build && electron-builder --win portable --x64"
+  },
+  "dependencies": {
+    "jassub": "^2.5.38"
+  },
+  "devDependencies": {
+    "@img/sharp-win32-x64": "^0.35.6",
+    "@playwright/test": "^1.65.1",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.0"
+  }
+}

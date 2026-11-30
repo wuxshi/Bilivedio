@@ -1,0 +1,27 @@
+appId: com.wuxshi.bilivedio
+productName: Bilivedio
+copyright: wuxshi
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**
+  - electron/**
+  - package.json
+asar: true
+npmRebuild: false
+electronDist: node_modules/electron/dist
+win:
+  icon: build/icon.ico
+  target:
+    - target: portable
+      arch:
+        - x64
+  artifactName: Bilivedio-${version}-portable-x64.${ext}
+portable:
+  artifactName: Bilivedio-${version}-portable-x64.${ext}
+  requestExecutionLevel: user
+nsis:
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>Bilivedio</title>
+  </head>
+  <body>
+    <main>
+      <h1>Bilivedio</h1>
+      <section class="file-picker" aria-label="文件选择">
+        <label>视频 <input id="video-file" type="file" accept="video/mp4,video/*" /></label>
+        <label>ASS 弹幕 <input id="ass-file" type="file" accept=".ass,.ssa" /></label>
+        <label>中文字体 <input id="font-file" type="file" accept=".ttf,.otf,.woff,.woff2" /></label>
+      </section>
+      <p id="status" role="status">请选择本地 MP4、同名 ASS 和黑体字体；文件不会上传或转码。</p>
+      <div id="player-shell">
+        <div id="stage">
+          <video id="video" playsinline preload="auto"></video>
+          <canvas id="subtitle-canvas"></canvas>
+        </div>
+        <section class="playback-controls" aria-label="播放控制">
+          <button id="play-button" type="button" disabled>播放</button>
+          <input id="timeline" type="range" min="0" max="0" step="0.001" value="0" aria-label="播放进度" />
+          <span id="time-display">00:00:00 / 00:00:00</span>
+          <form id="seek-form">
+            <input id="seek-time" type="number" min="0" step="0.001" placeholder="输入跳转时间（秒）" aria-label="跳转秒数" />
+            <button type="submit">跳转</button>
+          </form>
+          <label><input id="subtitles-toggle" type="checkbox" checked disabled /> 显示弹幕</label>
+          <label class="fps-picker">弹幕帧率
+            <select id="fps-select" aria-label="弹幕渲染帧率上限">
+              <option value="auto">跟随刷新率</option>
+              <option value="30">30</option>
+              <option value="60" selected>60</option>
+              <option value="120">120</option>
+            </select>
+          </label>
+          <button id="fullscreen-button" type="button">全屏</button>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
