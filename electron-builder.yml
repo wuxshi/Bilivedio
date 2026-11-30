@@ -1,5 +1,5 @@
-appId: com.wuxshi.danmakuplayer
-productName: 弹幕播放器
+appId: com.wuxshi.bilivedio
+productName: Bilivedio
 copyright: wuxshi
 directories:
   output: release
@@ -17,9 +17,9 @@ win:
     - target: portable
       arch:
         - x64
-  artifactName: DanmakuPlayer-${version}-portable-x64.${ext}
+  artifactName: Bilivedio-${version}-portable-x64.${ext}
 portable:
-  artifactName: DanmakuPlayer-${version}-portable-x64.${ext}
+  artifactName: Bilivedio-${version}-portable-x64.${ext}
   requestExecutionLevel: user
 nsis:
   installerIcon: build/icon.ico

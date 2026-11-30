@@ -1,4 +1,4 @@
-# 弹幕播放器（danmaku-player）
+# Bilivedio
 
 一个本地 **MP4 + ASS 弹幕** 桌面播放器。视频和弹幕是两个独立的层：弹幕可以随时开关，不影响画面，也不会重新编码或修改视频文件。
 
@@ -41,7 +41,7 @@ npm run build      # 构建前端产物到 dist/
 npm run dist:win
 ```
 
-产物：`release/DanmakuPlayer-<版本>-portable-x64.exe`（单文件免安装，首次启动需要自解压，稍慢）。
+产物：`release/Bilivedio-<版本>-portable-x64.exe`（单文件免安装，首次启动需要自解压，稍慢）。
 
 图标由 `logo.svg` 生成（`npm run icon`），输出 `build/icon.ico`。
 
